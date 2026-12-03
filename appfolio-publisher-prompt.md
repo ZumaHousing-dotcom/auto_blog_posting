@@ -26,7 +26,10 @@ both n8n and the AppFolio Websites dashboard. No passwords are shared with Claud
 >    - Subtitle: replace the template placeholder line ("This is a subtitle for your new post")
 >      with the row's `meta_description`. Never leave placeholder text in a draft.
 >    - Author: set it to "No Author".
->    - Tags: create each tag from `tags` if it does not exist yet, then attach them all.
+>    - Tags: use at most 3 tags, the first 3 in `tags`. Reuse an existing AppFolio tag with the same
+>      name if there is one. Create a new tag only if none exists, and never create a blank or
+>      unnamed tag. Never attach any other existing tag (for example "Care Tips"). After
+>      saving, check the post shows only those tags.
 >    - SEO description: `meta_description`. Set the slug to `slug` and the SEO title to
 >      `seo_title` if those fields exist.
 >    - Image alt text: `cover_alt`, set when you upload the cover.
