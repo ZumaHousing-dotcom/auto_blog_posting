@@ -16,11 +16,10 @@ both n8n and the AppFolio Websites dashboard. No passwords are shared with Claud
 >    - Title: the row's `title`
 >    - Body: the row's `body_html`. Paste it as formatted content, or switch the editor to its
 >      HTML/source view if it has one, so the headings, bullets and bold text come through.
->    - Image: open `cover_link` (Google Drive), download the PNG, upload it, and set the alt text
->      to `cover_alt`
+>    - Image: open the row's `cover_link` (a direct Google Drive download link), download the PNG,
+>      upload it, and set the alt text to `cover_alt`. If the link is empty or fails, tell me and skip the image.
 >    Save it as a draft, then repeat for the remaining rows.
-> 3. Add post details. Open each draft and click Post Settings. Add the author name (ask me
->    which one if I haven't said), `tags`, and the SEO description (`meta_description`). Set the
+> 3. Add post details. Open each draft and click Post Settings. Set the author to "No Author", add `tags`, and the SEO description (`meta_description`). Set the
 >    slug to `slug` and the SEO title to `seo_title` if those fields exist. Add `faq_jsonld` only
 >    if there is a custom code or schema field, otherwise skip it and tell me.
 > 4. Schedule the go-live dates. Do NOT click Publish. Show me a short summary of every draft
