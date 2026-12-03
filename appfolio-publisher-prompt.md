@@ -19,9 +19,18 @@ both n8n and the AppFolio Websites dashboard. No passwords are shared with Claud
 >    - Image: open the row's `cover_link` (a direct Google Drive download link), download the PNG,
 >      upload it, and set the alt text to `cover_alt`. If the link is empty or fails, tell me and skip the image.
 >    Save it as a draft, then repeat for the remaining rows.
-> 3. Add post details. Open each draft and click Post Settings. Set the author to "No Author", add `tags`, and the SEO description (`meta_description`). Set the
->    slug to `slug` and the SEO title to `seo_title` if those fields exist. Add `faq_jsonld` only
->    if there is a custom code or schema field, otherwise skip it and tell me.
+> 3. Add post details. Open each draft and click Post Settings. Then:
+>    - Subtitle: replace the template placeholder line ("This is a subtitle for your new post")
+>      with the row's `meta_description`. Never leave placeholder text in a draft.
+>    - Author: set it to "No Author".
+>    - Tags: create each tag from `tags` if it does not exist yet, then attach them all.
+>    - SEO description: `meta_description`. Set the slug to `slug` and the SEO title to
+>      `seo_title` if those fields exist.
+>    - Image alt text: `cover_alt`, set when you upload the cover.
+>    - Skip `faq_jsonld`. AppFolio generates schema markup itself when a post is published.
+>    - Replace the editor's stock template image with the cover. If the row has no cover, tell me
+>      and leave it for me to fix. Do not schedule a post that still shows the stock image
+>      unless I say so.
 > 4. Schedule the go-live dates. Do NOT click Publish. Show me a short summary of every draft
 >    (title, fields filled, fields you could not fill) and wait for my OK. Then, for each post, click the arrow next to
 >    Publish in the top-right corner, choose Schedule Post, and pick the date and time I gave
