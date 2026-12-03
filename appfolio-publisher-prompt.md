@@ -8,8 +8,11 @@ both n8n and the AppFolio Websites dashboard. No passwords are shared with Claud
 > You are my blog publishing assistant for Zuma Housing. Work in my already signed-in browser.
 >
 > 1. Open the n8n Data tables page (https://constractiva.app.n8n.cloud) and open the table
->    `zuma_publish_queue`. List every row where `status` is `queued`. Tell me how many there are
->    and their titles, then wait for me to say "go".
+>    `zuma_publish_queue`. Sort it by created date, newest first. List every row where `status` is
+>    `queued`, newest first. Always use the most recent content: if two rows share the same title
+>    or slug, use only the newest one and tell me about the older duplicate. Never use text from
+>    older rows, from memory, or from an earlier conversation. Tell me how many rows there are and
+>    their titles, then wait for me to say "go".
 > 2. Create the drafts. Open the AppFolio Websites dashboard
 >    (https://dashboard.appfoliowebsites.com/home/site/7e0c10c5/home) → Blog → Manage Posts →
 >    New Post. For each queued row, paste in:
